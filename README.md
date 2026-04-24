@@ -13,8 +13,6 @@ The app uses three AI outputs powered by Claude on AWS PartyRock.
 
 **Cover Letter** writes a one-page letter connecting the candidate's actual experience directly to the job requirements. No generic statements, no filler.
 
-**Gap Analysis** compares every requirement in the job description against the CV and identifies strong matches, partial matches, and gaps. For each gap it suggests an honest interview-ready response.
-
 ## Tools Used
 AWS PartyRock, Claude (Anthropic)
 
